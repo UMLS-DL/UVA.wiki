@@ -1,0 +1,1 @@
+This page explains a step-by-step installation demonstrated with images
