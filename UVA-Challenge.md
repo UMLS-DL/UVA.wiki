@@ -5,9 +5,9 @@
 2. UVA Task 
 
 3. Organizing Team
-Vinh Nguyen, National Library of Medicine, NIH
-Olivier Bodenreider, National Library of Medicine, NIH
-Amit Sheth, AIISC, University of South Carolina
+* Vinh Nguyen, National Library of Medicine, NIH
+* Olivier Bodenreider, National Library of Medicine, NIH
+* Amit Sheth, AIISC, University of South Carolina
 
 
 4. Venue
