@@ -1,6 +1,6 @@
 1. Purpose
 - Introduce the new UVA task to different research communities including semantic web, machine learning, and natural language processing. 
-- Promote the research in these areas with the new datasets that are multi-fold larger than state-of-the-art datasets.
+- Promote the research in these areas with the new datasets that are several orders of magnitude larger than state-of-the-art datasets.
 
 2. UVA Task 
 
